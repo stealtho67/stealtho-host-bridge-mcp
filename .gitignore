@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.so
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+envs/
+
+# Environment & secrets
+.env
+.env.*
+secrets/
+*.key
+*.pem
+*.crt
+
+# Runtime data
+logs/
+workspace-data/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+.docker/
+
+# Git
+.git/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
